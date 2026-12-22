@@ -2,7 +2,7 @@
 
 **XP Timeline** is a World of Warcraft: Forever (`Interface 16001`) addon that tracks your XP gains on a chronological, level-proportional timeline with per-run dungeon & raid breakdowns, quest turn-in markers, a minimal floating live bar, hypothetical completed-quest XP previews, and full local data logging for future analysis.
 
-Created by **Kornilio Tribalis** · Version **0.0.1**
+Created by **Kornilio Tribalis** for the World Of Warcraft community · Version **0.0.1**
 
 ![XP Timeline Screenshot](assets/screenshot.png)
 
