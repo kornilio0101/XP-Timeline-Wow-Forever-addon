@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: |cff00d1b2XP|r Timeline
+## Notes: Tracks XP gains on a chronological timeline with per-run Dungeon and Raid breakdowns, quest turn-in markers, draggable live timeline bar, and full local data logging.
+## Author: Kornilio Tribalis
+## Version: 0.0.1
+## IconTexture: Interface\AddOns\XPTimeline\Media\icon
+## SavedVariables: XPTimelineAccountDB
+## SavedVariablesPerCharacter: XPTimelineDB
+## AllowLoadGameType: standard, camelot
+
+Core.lua
+Tracker.lua
+UI.lua
