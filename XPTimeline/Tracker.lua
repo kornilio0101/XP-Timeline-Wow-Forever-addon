@@ -667,36 +667,6 @@ function ns.HandleEvent(event, ...)
     end
 end
 
-function ns.DeleteRun(runId)
-    if not ns.db then return end
-    for i = #ns.db.runs, 1, -1 do
-        if ns.db.runs[i].id == runId then
-            if ns.db.activeRunId == runId then
-                ns.db.activeRunId = nil
-            end
-            table.remove(ns.db.runs, i)
-            break
-        end
-    end
-    for i = #ns.db.events, 1, -1 do
-        if ns.db.events[i].runId == runId then
-            table.remove(ns.db.events, i)
-        end
-    end
-    ns.FireUpdate("delete_run")
-end
-
-function ns.DeleteBackup(backupId)
-    if not ns.db or not ns.db.backups then return end
-    for i = #ns.db.backups, 1, -1 do
-        if ns.db.backups[i].id == backupId then
-            table.remove(ns.db.backups, i)
-            break
-        end
-    end
-    ns.FireUpdate("backup_delete")
-end
-
 function ns.ClearAllData()
     if not ns.db then return end
 

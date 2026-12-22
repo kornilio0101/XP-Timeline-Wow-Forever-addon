@@ -1156,11 +1156,8 @@ local function GetRunCard(parent, idx)
     card.rateText:SetPoint("TOPRIGHT", -14, -31)
     card.rateText:SetJustifyH("RIGHT")
 
-    card.viewBtn = CreateStyledButton(card, "Timeline", 68, 22)
-    card.viewBtn:SetPoint("BOTTOMRIGHT", -48, 8)
-
-    card.delBtn = CreateStyledButton(card, "X", 28, 22)
-    card.delBtn:SetPoint("BOTTOMRIGHT", -12, 8)
+    card.viewBtn = CreateStyledButton(card, "Timeline", 74, 22)
+    card.viewBtn:SetPoint("BOTTOMRIGHT", -12, 8)
 
     card:EnableMouse(true)
     card:SetScript("OnEnter", function(self)
@@ -1514,9 +1511,6 @@ local function RefreshRunsTab()
         card.viewBtn:SetScript("OnClick", function()
             scopedRunId = r.id
             ns.SwitchTab("timeline")
-        end)
-        card.delBtn:SetScript("OnClick", function()
-            ns.DeleteRun(r.id)
         end)
 
         card:Show()
